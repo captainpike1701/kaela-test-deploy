@@ -1,0 +1,1 @@
+{"name":"kaela-test-deploy","private":true,"scripts":{"start":"npx serve -s . -l ${PORT:-3000}"}}
